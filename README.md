@@ -4,10 +4,15 @@ Projeto simples desenvolvido em PHP puro utilizando a biblioteca FPDF para gerar
 
 ## Funcionalidades
 
-- Geração de PDF local
+- Geração dinâmica de PDF
 - Formulário HTML
-- Dados dinâmicos
-- Data automática
+- Dados enviados pelo usuário
+- Data e hora automáticas
+- Validação de campos obrigatórios
+- Validação numérica de valores
+- Conversão de valor brasileiro (vírgula para ponto)
+- Validação de tamanho mínimo
+- Remoção de espaços extras com trim()
 - Estrutura simples sem framework
 
 ## Tecnologias utilizadas
@@ -53,8 +58,9 @@ O objetivo deste projeto é praticar:
 
 ## Próximas melhorias
 
-- validação de campos;
-- QR Code;
-- exportação automática;
+- geração de QR Code;
+- exportação automática de arquivos;
 - layout mais profissional;
-- número de protocolo.
+- número de protocolo;
+- download automático do PDF;
+- estilização do formulário.
