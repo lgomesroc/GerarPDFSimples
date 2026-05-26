@@ -1,31 +1,35 @@
-<?php
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerar PDF</title>
+</head>
+<body>
 
-require('fpdf.php');
+    <h1>Gerador de comprovante</h1>
 
-$pdf = new FPDF();
+    <form action="gerar.php" method="POST">
 
-$pdf->AddPage();
+        <label>Nome:</label>
+        <br>
+        <input type="text" name="nome">
+        <br><br>
 
-$pdf->SetFont('Arial', 'B', 18);
+        <label>Valor:</label>
+        <br>
+        <input type="text" name="valor">
+        <br><br>
 
-$pdf->Cell(190, 10, 'Comprovante simples', 0, 1, 'C');
+        <label>Descrição:</label>
+        <br>
+        <textarea name="descricao"></textarea>
+        <br><br>
 
-$pdf->Ln(10);
+        <button type="submit">
+            Gerar PDF
+        </button>
 
-$pdf->SetFont('Arial', '', 12);
+    </form>
 
-$pdf->Cell(50, 10, 'Nome: Luciano Rocha', 0, 1);
-
-$pdf->Cell(50, 10, 'Setor: Estudos PHP', 0, 1);
-
-$pdf->Cell(50, 10, 'Data: 25/05/2026', 0, 1);
-
-$pdf->Ln(10);
-
-$pdf->MultiCell(
-    0,
-    10,
-    'Este PDF foi gerado localmente usando PHP e a biblioteca FPDF.'
-);
-
-$pdf->Output();
+</body>
+</html>
